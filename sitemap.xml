@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ubergiftcard.vercel.app/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ubergiftcard.vercel.app/images/gift_voucher-13.png</image:loc>
+      <image:title>Win an Uber Gift Card worth up to $1,000</image:title>
+      <image:caption>Enter to win an Uber Gift Card worth up to $1,000 - Uber gift card, Uber Eats gift card, gift certificate for Uber</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ubergiftcard.vercel.app/images/images-logo.png</image:loc>
+      <image:title>ubergiftcard.vercel.app Logo</image:title>
+    </image:image>
+  </url>
+</urlset>
