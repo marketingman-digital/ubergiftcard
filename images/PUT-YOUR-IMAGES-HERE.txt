@@ -1,0 +1,4 @@
+Replace with:
+- images-logo.png (logo + favicon)
+- gift_voucher-13.png (1200x630 social share banner)
+Paths already referenced in index.html meta.
