@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0a0a0a;
+  --paper: #ffffff;
+  --mist: #f4f4f2;
+  --line: #e4e4e0;
+  --muted: #5f6368;
+  --green: #06c167;
+  --green-dark: #048a4a;
+  --lime: #d9f7e5;
+  --gold: #ffcf3f;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+}
+a { color: inherit; }
+button { font: inherit; }
+::selection { background: #06c167; color: #fff; }
+
+.display-font {
+  font-family: "Trebuchet MS", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.card-shadow { box-shadow: 0 18px 50px rgba(0,0,0,.11); }
+.soft-shadow { box-shadow: 0 10px 30px rgba(0,0,0,.07); }
+.gift-sheen {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(6,193,103,.78) 0 14%, transparent 15%),
+    radial-gradient(circle at 12% 88%, rgba(255,207,63,.5) 0 18%, transparent 19%),
+    linear-gradient(135deg, #111 0%, #242424 58%, #050505 100%);
+}
+.hero-grid {
+  background-image: linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+.marquee-track { animation: marquee 24s linear infinite; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.pulse-dot { animation: pulseDot 1.6s ease-in-out infinite; }
+@keyframes pulseDot { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.72); } }
